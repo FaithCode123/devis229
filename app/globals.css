@@ -1,6 +1,23 @@
 @import "tailwindcss";
 
 :root {
+  color-scheme: light !important;
+}
+
+input, textarea, select {
+  color: #111111 !important;
+  background-color: #ffffff !important;
+  -webkit-text-fill-color: #111111 !important;
+  caret-color: #111111 !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #888888 !important;
+  opacity: 1 !important;
+}
+
+
+:root {
   --background: #ffffff;
   --foreground: #171717;
 }
