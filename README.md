@@ -19,6 +19,8 @@ En 2 minutes, ils créent un devis PDF avec leur bannière, leur total, leur ava
 - Numéro du client sur la facture
 - Envoi WhatsApp en 1 clic
 - Photo stockée en IndexedDB (pas de QuotaExceededError)
+- **Supabase** - Auth, base de données et sécurité
+- **PostgreSQL** - Triggers et règles RLS
 
 ### Tech
 
